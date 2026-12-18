@@ -1,0 +1,8 @@
+numpy
+pandas
+matplotlib
+pillow
+datasets
+mediapipe
+tensorflow
+keras

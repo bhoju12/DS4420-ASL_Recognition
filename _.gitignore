@@ -1,0 +1,7 @@
+# MediaPipe model file (downloaded automatically by the notebook)
+hand_landmarker.task
+
+# Python / Jupyter clutter
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
