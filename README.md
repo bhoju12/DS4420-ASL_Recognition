@@ -5,7 +5,7 @@ DS4420 Project 1 â€” classifying static American Sign Language (ASL) letters Aâ€
 1. **CNN (Keras)** trained directly on cropped grayscale hand images.
 2. **MLP built from scratch in NumPy** trained on 21 hand keypoints extracted with Google MediaPipe.
 
-**Authors:** Aman Bhojwani, [Partner name]
+**Authors:** Aman Bhojwani
 
 ## Results (held-out test set, 144 images, 26 classes)
 
